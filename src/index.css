@@ -1,0 +1,157 @@
+body {
+  background-color: #161616;
+  color: white;
+  font-family: "Segoe UI", Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+.card {
+  background: linear-gradient(145deg, #ffffff, #f8fafc);
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  padding: 28px 24px;
+  margin: 15px;
+  width: 280px;
+  max-width: 100%;
+  box-sizing: border-box;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: top;
+  gap: 14px;
+  text-align: center;
+
+  box-shadow:
+    0 4px 6px rgba(15, 23, 42, 0.03),
+    0 12px 30px rgba(15, 23, 42, 0.08);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+
+  animation: appear 0.5s ease;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  border-color: #93c5fd;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.13);
+}
+
+.card .card-image {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid white;
+
+  box-shadow:
+    0 0 0 2px #dbeafe,
+    0 5px 15px rgba(0, 0, 0, 0.1);
+
+  transition: transform 0.3s ease;
+}
+
+.card .card-image:hover {
+  transform: scale(1.06);
+}
+
+.card .card-title {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 23px;
+  font-weight: 700;
+  color: #1e293b;
+  letter-spacing: -0.5px;
+  margin: 8px 0 0;
+  width: 100%;
+}
+
+.card .card-para {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #64748b;
+  margin: 0 0 8px;
+  line-height: 1.6;
+  width: 100%;
+}
+
+.card .card-like {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  padding: 10px;
+  background-color: #eff6ff;
+  border-radius: 12px;
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.card .card-like:hover {
+  transform: scale(1.15);
+  background-color: #dbeafe;
+}
+
+.card .card-like:active {
+  transform: scale(0.9);
+}
+
+.card img:not(.card-image):not(.card-like) {
+  object-fit: contain;
+  padding: 8px;
+  border-radius: 12px;
+  background-color: #f1f5f9;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.card img:not(.card-image):not(.card-like):hover {
+  background-color: #dbeafe;
+  transform: scale(1.1);
+}
+
+.card img:not(.card-image):not(.card-like):active {
+  transform: scale(0.9);
+}
+
+.card input {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background-color: #f8fafc;
+  color: #1e293b;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 13px;
+  outline: none;
+  transition: all 0.3s ease;
+  animation: appear 0.3s ease;
+}
+
+.card input::placeholder {
+  color: #94a3b8;
+}
+
+.card input:focus {
+  border-color: #3b82f6;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
